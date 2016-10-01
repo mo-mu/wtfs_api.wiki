@@ -12,13 +12,13 @@ Auto_increment | true |
 
 ## Users
 
-    | id | email | password
---- | --- | --- | ---
-    | PK | 이메일 | 비밀번호
-datatype | int | string | string
-NULL | | true | true
+    | id | email | password | uuid
+--- | --- | --- | --- | ---
+    | PK | 이메일 | 비밀번호 | uuid
+datatype | int | string | string | string
+NULL | | true | true | 
 Auto_increment | true |
-* unique key: (id), (email)
+* unique key: (id), (email), (uuid)
 
 ## Answer
 
