@@ -5,21 +5,27 @@
     | id | q | created_at
 --- | --- | --- | ---
     | PK | 질문 텍스트 | 생성 시간
-NULL | false | false | false
+datatype | int | string | date
+NULL | | | |
 Auto_increment | true |
+* unique key: (id)
 
 ## Users
 
     | id | email | password
 --- | --- | --- | ---
     | PK | 이메일 | 비밀번호
-NULL | false | true | true
+datatype | int | string | string
+NULL | | true | true
 Auto_increment | true |
+* unique key: (id), (email)
 
 ## Answer
 
-    | id | question_id | user_id | a
---- | --- | --- | --- | ---
-    | PK | Question id | User id | 답변 텍스트
-NULL | false | false | false | false
+    | id | question_id | user_id | a | created_at
+--- | --- | --- | --- | --- | ---
+    | PK | Question id | User id | 답변 텍스트 | 답변 시간
+datatype | int | int | int | string | date
+NULL | | | | | |
 Auto_increment | true |
+* unique key: (id), (question_id, user_id, created_at)
