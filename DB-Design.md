@@ -2,30 +2,31 @@
 
 ## Questions
 
-    | id | q | created_at
---- | --- | --- | ---
-    | PK | 질문 텍스트 | 생성 시간
-datatype | int | string | date
+    | id | q | created_at | updated_at
+--- | --- | --- | --- | ---
+    | PK | 질문 텍스트 
+datatype | int | string | datetime | datetime
 NULL | | | |
 Auto_increment | true |
-* unique key: (id)
+* primary key: [id]
 
 ## Users
 
-    | id | email | password | uuid
---- | --- | --- | --- | ---
-    | PK | 이메일 | 비밀번호 | uuid
-datatype | int | string | string | string
+    | uuid | email | password | created_at | updated_at
+--- | --- | --- | --- | --- | --- 
+    | PK | 이메일 | 비밀번호 
+datatype | uuid | string | string | datetime | datetime
 NULL | | true | true | 
-Auto_increment | true |
-* unique key: (id), (email), (uuid)
+Auto_increment |  |
+* primary key: [uuid]
+* unique key: [email]
 
 ## Answer
 
-    | id | question_id | user_id | a | created_at
+    | question_id | user_id | a | created_at | updated_at
 --- | --- | --- | --- | --- | ---
-    | PK | Question id | User id | 답변 텍스트 | 답변 시간
-datatype | int | int | int | string | date
-NULL | | | | | |
-Auto_increment | true |
-* unique key: (id), (question_id, user_id, created_at)
+    | Question id | User id | 답변 텍스트 | 답변 시간
+datatype | int | int | string | date | datetime
+NULL | | | | |
+Auto_increment |
+* primary key: [question_id, user_id, created_at]
