@@ -1,6 +1,8 @@
 # Tables
 
-## Questions
+* **모든 테이블의 created_at과 updated_at 컬럼은 자동으로 값이 삽입되니까 레코드 추가시 값을 넣지 않아도 됨.**
+
+### Questions
 
     | id | q | created_at | updated_at
 --- | --- | --- | --- | ---
@@ -10,7 +12,7 @@ NULL | | | |
 Auto_increment | true |
 * primary key: [id]
 
-## Users
+### Users
 
     | uuid | email | password | created_at | updated_at
 --- | --- | --- | --- | --- | --- 
@@ -21,7 +23,7 @@ Auto_increment |  |
 * primary key: [uuid]
 * unique key: [email]
 
-## Answer
+### Answer
 
     | question_id | user_id | a | created_at | updated_at
 --- | --- | --- | --- | --- | ---
